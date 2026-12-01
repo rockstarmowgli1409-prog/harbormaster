@@ -1,5 +1,7 @@
 # Harbormaster
 
+Live desk: https://harbormaster-xi.vercel.app
+
 A working sample of a container-terminal desk. The same frozen facts drive three interview benches: retrieval you can measure, a crew that survives a failed worker, and a browser agent that cannot cite a number it did not read.
 
 This is not a claim that a terminal runs it.

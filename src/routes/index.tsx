@@ -78,7 +78,14 @@ function Brief() {
       <p className="mt-6 max-w-2xl text-sm leading-relaxed text-faint">
         Ranking and the crew’s arithmetic run in the browser, so a walkthrough does not depend on a model.
         Grok writes the cited answer, the radio memo, and — if you ask — each click in the portal.
-        The desk date is frozen at 1 Dec 2026 so the day counts stay checkable.
+        The desk date is frozen at 1 Dec 2026 so the day counts stay checkable.{" "}
+        <a
+          href="https://github.com/rockstarmowgli1409-prog/harbormaster"
+          className="underline decoration-line underline-offset-2"
+        >
+          Source
+        </a>
+        .
       </p>
     </Shell>
   );
